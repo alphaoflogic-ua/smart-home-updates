@@ -1,8 +1,8 @@
 {
   "esp32-climate": {
-    "version": "0.1.42",
-    "file": "esp32-climate@0.1.42.bin",
-    "checksum": "sha256:4c6e360e22d432f1b36073718b70c16d00fe69f246ec3a3cb225c97daa041918"
+    "version": "0.1.43",
+    "file": "esp32-climate@0.1.43.bin",
+    "checksum": "sha256:1acca83d5129ca4da65be914f12335233380b98241450d3a93c5ae53b8a7d564"
   },
   "esp32-pir": {
     "version": "0.1.41",
