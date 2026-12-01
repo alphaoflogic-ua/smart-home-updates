@@ -1,28 +1,28 @@
 {
   "esp32-climate": {
-    "version": "0.1.43",
-    "file": "esp32-climate@0.1.43.bin",
-    "checksum": "sha256:1acca83d5129ca4da65be914f12335233380b98241450d3a93c5ae53b8a7d564"
+    "version": "0.1.44",
+    "file": "esp32-climate@0.1.44.bin",
+    "checksum": "sha256:c222f2244b804bb4ade8015bb9143363e716e3da80e8782992719bb2f880a123"
   },
   "esp32-pir": {
-    "version": "0.1.41",
-    "file": "esp32-pir@0.1.41.bin",
-    "checksum": "sha256:9f02f86634f54a66a7d2d8914c5445523131e02fa218529214d991b2e631b0e1"
+    "version": "0.1.44",
+    "file": "esp32-pir@0.1.44.bin",
+    "checksum": "sha256:21844d8c937785311bcbda1adbf42f335f939451b6c7c3412247f02a7806627a"
   },
   "esp32-switch-pir": {
-    "version": "0.1.41",
-    "file": "esp32-switch-pir@0.1.41.bin",
-    "checksum": "sha256:08b734741d2fcb5676e59aaccca411115032c0fc5a9e360c0df870b8db92320c"
+    "version": "0.1.44",
+    "file": "esp32-switch-pir@0.1.44.bin",
+    "checksum": "sha256:379bd45561581f72cc4be06599b981fdfdf07d028c772c81e6f4f4646d4910eb"
   },
   "esp32-light": {
-    "version": "0.1.41",
-    "file": "esp32-light@0.1.41.bin",
-    "checksum": "sha256:ee487c94ed49fddd90fa9058bae522662979f344bdbffce9e4d3bf239224377b"
+    "version": "0.1.44",
+    "file": "esp32-light@0.1.44.bin",
+    "checksum": "sha256:bfbc640a26fe0f3c9ad71e15ecc872b53f1c88ba355c175b7427a2021f907e88"
   },
   "esp32-light-cct": {
-    "version": "0.1.41",
-    "file": "esp32-light-cct@0.1.41.bin",
-    "checksum": "sha256:915c1041b10bcd3ed1295b66a9b2cb5f1e8ed2a97d1d4f0a1e9a1ba84a296025"
+    "version": "0.1.44",
+    "file": "esp32-light-cct@0.1.44.bin",
+    "checksum": "sha256:3615821b97d7ba56a8c89262e6cf3337acd5243ab52f32ef7a22c6d2460ae4a5"
   },
   "esp32_c3_super_mini-relay": {
     "version": "0.1.33",
@@ -30,18 +30,18 @@
     "checksum": "sha256:6c303ea0cfec7cc12d01036cc6e36a59f5fdc41208d2aedd8f3091fbb29421b7"
   },
   "esp32-esp32c3-switch-pir": {
-    "version": "0.1.41",
-    "file": "esp32c3-switch-pir@0.1.41.bin",
-    "checksum": "sha256:5f3a636df9b77aff181b4dcb503e819ec99ef300cd59a64fba99c0139728cf61"
+    "version": "0.1.44",
+    "file": "esp32c3-switch-pir@0.1.44.bin",
+    "checksum": "sha256:639f128fe5e7d189cbf2943473ea98e4187aefe940f33f6525c1a691dff0868b"
   },
   "esp32_c3-light-cct": {
-    "version": "0.1.41",
-    "file": "esp32_c3-light-cct@0.1.41.bin",
-    "checksum": "sha256:93694f837cf6fdd05483586e308bac6727ae6d2f7a6d3665e3b88f0e9c0cad5a"
+    "version": "0.1.44",
+    "file": "esp32_c3-light-cct@0.1.44.bin",
+    "checksum": "sha256:208bc302fae05aee22d513d261111aca4343dd9ca39068f95c62abb79f29d224"
   },
   "esp32_c3-relay": {
-    "version": "0.1.41",
-    "file": "esp32_c3-relay@0.1.41.bin",
-    "checksum": "sha256:579eda34dcaf7495179cb12b1fa9b852bda6e3fce1c45955dc12a330a6c8a25b"
+    "version": "0.1.44",
+    "file": "esp32_c3-relay@0.1.44.bin",
+    "checksum": "sha256:4e68755ca1766980564117d98aa477127847b05c2ef2465137dc21e50f25d0d5"
   }
 }
