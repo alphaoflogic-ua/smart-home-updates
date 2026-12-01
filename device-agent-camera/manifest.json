@@ -1,5 +1,5 @@
 {
-  "version": "0.1.16",
-  "binary": "https://github.com/alphaoflogic-ua/smart-home-updates/releases/download/device-agent-camera-v0.1.16/device-agent-camera-linux-arm64",
-  "checksum": "sha256:6f32fe79aeb2e9812b6af7cc4b8b9248fa110dd2037da416e9f634fe6572732e"
+  "version": "0.1.17",
+  "binary": "https://github.com/alphaoflogic-ua/smart-home-updates/releases/download/device-agent-camera-v0.1.17/device-agent-camera-linux-arm64",
+  "checksum": "sha256:6a05fb065a3bc9c67b1f30f2fc4ac5fc19c0dceb7cffce2f0dee13c61875fcdd"
 }
