@@ -3,7 +3,7 @@ set -euo pipefail
 
 if [ ! -t 0 ] && [ -z "${_RESET_REEXEC:-}" ]; then
   TMP=$(mktemp /tmp/reset-station.XXXXXX.sh)
-  curl -fsSL "https://raw.githubusercontent.com/alphaoflogic-ua/smart-home-updates/main/reset-station.sh" -o "$TMP"
+  curl -fsSL "https://updates.svaroh.com/reset-station.sh" -o "$TMP"
   chmod +x "$TMP"
   _RESET_REEXEC=1 exec bash "$TMP" "$@" < /dev/tty
 fi
@@ -80,4 +80,4 @@ sudo docker system prune -af 2>/dev/null || true
 
 echo ""
 echo "Done. Ready for fresh install:"
-echo "  curl -fsSL https://raw.githubusercontent.com/alphaoflogic-ua/smart-home-updates/main/install-agent.sh | sudo bash"
+echo "  curl -fsSL https://updates.svaroh.com/install-agent.sh | sudo bash"

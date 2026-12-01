@@ -6,9 +6,7 @@ set -euo pipefail
 # the station and other services untouched.
 # Set PURGE_DATA=1 to also delete the persisted config (re-provisions on reinstall).
 
-UPDATES_REPO="${UPDATES_REPO:-alphaoflogic-ua/smart-home-updates}"
-BRANCH="${BRANCH:-main}"
-RAW="https://raw.githubusercontent.com/${UPDATES_REPO}/${BRANCH}"
+RAW="${UPDATES_URL:-https://updates.svaroh.com}"
 
 DEVICE="${1:-${DEVICE:-}}"
 

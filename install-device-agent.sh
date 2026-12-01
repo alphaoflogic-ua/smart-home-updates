@@ -16,9 +16,7 @@ else
 fi
 
 # ── config ────────────────────────────────────────────────────────────────────
-UPDATES_REPO="${UPDATES_REPO:-alphaoflogic-ua/smart-home-updates}"
-BRANCH="${BRANCH:-main}"
-RAW="https://raw.githubusercontent.com/${UPDATES_REPO}/${BRANCH}"
+RAW="${UPDATES_URL:-https://updates.svaroh.com}"
 
 DEVICE="${1:-${DEVICE:-}}"
 
@@ -33,7 +31,7 @@ if [ -z "$DEVICE" ]; then
   command -v curl >/dev/null 2>&1 || { sudo apt-get update -qq && sudo apt-get install -y curl; }
   mapfile -t DEVICES < <(curl -fsSL "${RAW}/device-agents.json" | grep -oE '"[a-z0-9-]+"' | tr -d '"')
   if [ "${#DEVICES[@]}" -eq 0 ]; then
-    echo "No device-agents published in ${UPDATES_REPO} yet." >&2
+    echo "No device-agents published at ${RAW} yet." >&2
     exit 1
   fi
   echo "Which device-agent to install?"
